@@ -497,7 +497,7 @@
                     "open_issues": 115,
                     "owner": "microsoft",
                     "repo": "LoRA",
-                    "stars": 13949,
+                    "stars": 13952,
                     "topics": [
                       "adaptation",
                       "deberta",
@@ -983,7 +983,7 @@
                 "open_issues": 13,
                 "owner": "StonyBrookNLP",
                 "repo": "ircot",
-                "stars": 287,
+                "stars": 288,
                 "topics": [
                   "chain-of-thought",
                   "large-language-models",
@@ -1137,7 +1137,7 @@
                 "open_issues": 5,
                 "owner": "pengbaolin",
                 "repo": "LLM-Augmenter",
-                "stars": 444,
+                "stars": 445,
                 "topics": []
               },
               "first_seen": "2026-08-28T18:50:58.381Z"
@@ -1203,11 +1203,11 @@
                 "id": 587050620,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-29T14:15:03Z",
-                "open_issues": 869,
+                "last_commit": "2026-12-01T13:44:34Z",
+                "open_issues": 864,
                 "owner": "stanfordnlp",
                 "repo": "dspy",
-                "stars": 39323,
+                "stars": 39334,
                 "topics": []
               },
               "first_seen": "2026-08-28T18:50:58.381Z"
@@ -1249,7 +1249,7 @@
                 "open_issues": 11,
                 "owner": "stanford-oval",
                 "repo": "WikiChat",
-                "stars": 1632,
+                "stars": 1633,
                 "topics": [
                   "chatbot",
                   "emnlp2023",
@@ -1480,7 +1480,7 @@
                 "open_issues": 262,
                 "owner": "chenfei-wu",
                 "repo": "TaskMatrix",
-                "stars": 33873,
+                "stars": 33874,
                 "topics": []
               },
               "first_seen": "2026-08-28T18:50:58.381Z"
@@ -1629,11 +1629,11 @@
                 "id": 552661142,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-30T19:21:15Z",
-                "open_issues": 797,
+                "last_commit": "2026-12-02T02:21:26Z",
+                "open_issues": 806,
                 "owner": "langchain-ai",
                 "repo": "langchain",
-                "stars": 150194,
+                "stars": 150260,
                 "topics": [
                   "agents",
                   "ai",
@@ -1675,7 +1675,7 @@
                 "open_issues": 1,
                 "owner": "zjunlp",
                 "repo": "EasyEdit",
-                "stars": 2948,
+                "stars": 2951,
                 "topics": [
                   "artificial-intelligence",
                   "baichuan",
@@ -1808,7 +1808,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T19:31:20.037Z",
+    "last_updated": "2026-12-02T03:08:20.333Z",
     "original_repository_info": {
       "archived": false,
       "description": "EMNLP'23 survey: a curation of awesome papers and resources on refreshing large language models (LLMs) without expensive retraining.",
