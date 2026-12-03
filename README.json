@@ -263,7 +263,7 @@
                     "open_issues": 4,
                     "owner": "Hunter-DDM",
                     "repo": "knowledge-neurons",
-                    "stars": 179,
+                    "stars": 178,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T18:50:58.381Z"
@@ -497,7 +497,7 @@
                     "open_issues": 115,
                     "owner": "microsoft",
                     "repo": "LoRA",
-                    "stars": 13952,
+                    "stars": 13953,
                     "topics": [
                       "adaptation",
                       "deberta",
@@ -595,7 +595,7 @@
                     "open_issues": 126,
                     "owner": "google-research",
                     "repo": "language",
-                    "stars": 1827,
+                    "stars": 1828,
                     "topics": [
                       "machine-learning",
                       "natural-language-processing",
@@ -1186,7 +1186,7 @@
                 "open_issues": 17,
                 "owner": "jzbjyb",
                 "repo": "FLARE",
-                "stars": 668,
+                "stars": 669,
                 "topics": []
               },
               "first_seen": "2026-08-28T18:50:58.381Z"
@@ -1203,11 +1203,11 @@
                 "id": 587050620,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-12-01T13:44:34Z",
-                "open_issues": 864,
+                "last_commit": "2026-12-02T17:30:10Z",
+                "open_issues": 877,
                 "owner": "stanfordnlp",
                 "repo": "dspy",
-                "stars": 39334,
+                "stars": 39353,
                 "topics": []
               },
               "first_seen": "2026-08-28T18:50:58.381Z"
@@ -1249,7 +1249,7 @@
                 "open_issues": 11,
                 "owner": "stanford-oval",
                 "repo": "WikiChat",
-                "stars": 1633,
+                "stars": 1634,
                 "topics": [
                   "chatbot",
                   "emnlp2023",
@@ -1320,7 +1320,7 @@
                 "open_issues": 5,
                 "owner": "ysymyth",
                 "repo": "ReAct",
-                "stars": 4298,
+                "stars": 4301,
                 "topics": [
                   "decision-making",
                   "large-language-models",
@@ -1480,7 +1480,7 @@
                 "open_issues": 262,
                 "owner": "chenfei-wu",
                 "repo": "TaskMatrix",
-                "stars": 33874,
+                "stars": 33872,
                 "topics": []
               },
               "first_seen": "2026-08-28T18:50:58.381Z"
@@ -1501,7 +1501,7 @@
                 "open_issues": 22,
                 "owner": "microsoft",
                 "repo": "MM-REACT",
-                "stars": 965,
+                "stars": 964,
                 "topics": []
               },
               "first_seen": "2026-08-28T18:50:58.381Z"
@@ -1522,7 +1522,7 @@
                 "open_issues": 17,
                 "owner": "jzbjyb",
                 "repo": "FLARE",
-                "stars": 668,
+                "stars": 669,
                 "topics": []
               },
               "first_seen": "2026-08-28T18:50:58.381Z"
@@ -1593,7 +1593,7 @@
                 "open_issues": 5,
                 "owner": "ysymyth",
                 "repo": "ReAct",
-                "stars": 4298,
+                "stars": 4301,
                 "topics": [
                   "decision-making",
                   "large-language-models",
@@ -1629,11 +1629,11 @@
                 "id": 552661142,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-12-02T02:21:26Z",
-                "open_issues": 806,
+                "last_commit": "2026-12-03T03:21:52Z",
+                "open_issues": 809,
                 "owner": "langchain-ai",
                 "repo": "langchain",
-                "stars": 150260,
+                "stars": 150329,
                 "topics": [
                   "agents",
                   "ai",
@@ -1675,7 +1675,7 @@
                 "open_issues": 1,
                 "owner": "zjunlp",
                 "repo": "EasyEdit",
-                "stars": 2951,
+                "stars": 2950,
                 "topics": [
                   "artificial-intelligence",
                   "baichuan",
@@ -1751,7 +1751,7 @@
                 "open_issues": 21,
                 "owner": "hiyouga",
                 "repo": "FastEdit",
-                "stars": 1366,
+                "stars": 1365,
                 "topics": [
                   "bloom",
                   "chatbots",
@@ -1808,7 +1808,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T03:08:20.333Z",
+    "last_updated": "2026-12-03T07:53:14.236Z",
     "original_repository_info": {
       "archived": false,
       "description": "EMNLP'23 survey: a curation of awesome papers and resources on refreshing large language models (LLMs) without expensive retraining.",
